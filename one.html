@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education Qualifications in Pakistan</title>
+</head>
+<body>
+    <!-- chap 13 to 14  -->
+     <!-- Q NO 1  -->
+      <script>
+let studentNames = [];
+
+studentNames.push("Ali");
+studentNames.push("Sara");
+
+console.log(studentNames);
+
+      </script>
+      <!-- Q NO 2  -->
+       <SCript>
+
+let studentNames1 = new Array();
+
+studentNames.push("Minha");
+studentNames.push("Ayesha");
+
+console.log(studentNames);
+       </SCript>
+
+       <!-- Q NO 3  -->
+        <script>
+            let Names= ["Ali", "Ayesha", "Ahmed", "Sara"];
+             console.log(Names);
+        </script>
+        <!-- Q NO 4  -->
+         <script>
+            let numbers = [10, 20, 30, 40, 50];
+          console.log(numbers);
+         </script>
+         <!-- Q NO 5  -->
+          <SCript>
+            let flags = [true, false, true, false];
+            console.log(flags);
+          </SCript>
+          <!-- Q NO 6  -->
+           <script>
+            let mixedArray = ["Ali", 25, true, null, "Student"];
+            console.log(mixedArray);
+           </script>
+          
+               <!-- Q NO 7  -->
+  <h2>Available Education Qualifications in Pakistan:</h2>
+  <ul id="qualificationsList"></ul>
+
+  <script>
+   
+    let qualifications = ["SSC", "HSC", "BSC", "BS", "BCOM", "MS", "M. Phil", "PhD"];
+    let list = document.getElementById("qualificationsList");
+
+    for (let i = 0; i < qualifications.length; i++) {
+      let listItem = document.createElement("li");
+      listItem.textContent = qualifications[i];
+      list.appendChild(listItem);
+    }
+  </script>
+
+      <!-- Q NO 8  -->
+       <script>
+var studentNames2 = ["Michael", "Jhon", "Tony"];
+var studentScores = [320, 230, 480];
+var totalMarks = 500;
+
+for (var i = 0; i < studentNames2.length; i++) {
+    var percentage = (studentScores[i] / totalMarks) * 100;
+    console.log("Score of " + studentNames2[i] + " is " + studentScores[i] + ".  percentage : " + percentage + "%");
+}
+    </script>
+ 
+ <!-- Q NO 10  -->
+  <script>
+
+let studentScores2 = [320, 230, 480, 120];
+console.log("Scores of students : " + studentScores2.join(", "));
+
+studentScores2.sort(function(a, b) {
+  return a - b;
+});
+console.log("Ordered scores of students : " + studentScores2.join(", "));
+  </script>
+
+  <!-- Q NO 11  -->
+   <script>
+var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+
+var selectedCities = [cities[2], cities[3]]; 
+
+console.log("Cities list: ", cities);
+console.log("Selected cities list: ", selectedCities);
+   </script>
+
+   <!-- Q NO 12  -->
+    <script>
+var arr = ["This", "is", "my", "cat"];
+
+var result = arr.join(" ");
+
+console.log("Array: " + arr);
+console.log("String: " + result);
+    </script>
+
+    <!-- Q NO 13 -->
+     <script>
+var devices = [ "keyboard", "mouse", "printer", "monitor"];
+                
+console.log("Devices: " + devices.join(", "));
+
+
+console.log("Out: " + devices.shift());
+console.log("Out: " + devices.shift());
+console.log("Out: " + devices.shift());
+console.log("Out: " + devices.shift());
+     </script>
+
+     <!-- Q NO 14  -->
+      <script>
+var devices = ["moniter", "printer", "mouse", "keyboard"];
+
+
+console.log("devices: " + devices.join(", "));
+
+console.log("out: " + devices.shift());  
+console.log("out: " + devices.shift()); 
+console.log("out: " + devices.shift()); 
+console.log("out: " + devices.shift());  
+      </script>
+
+      <!-- Q NO 15  -->
+         <h1>Phone Manufacturers Dropdown</h1>
+       <script>
+           // Step 1: Store phone manufacturers in an array
+    var phoneManufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+
+    // Step 2: Start creating the dropdown menu
+    document.write("<select>");
+
+    // Step 3: Loop through the array and add each manufacturer as an option
+    for (var i = 0; i < phoneManufacturers.length; i++) {
+        document.write("<option>" + phoneManufacturers[i] + "</option>");
+    }
+
+    // Step 4: Close the dropdown
+    document.write("</select>");
+       </script>
+</body>
+</html>

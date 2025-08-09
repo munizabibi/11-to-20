@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <ul id="fruitList"></ul>
+        <p id="output"></p>  
+
+  <p id="output"></p> 
+    <p id="oddSeries"></p> 
+    <p id="counting"></p>
+      <p id="seriesK"></p>
+        <p id="result"></p>
+
+
+
+   <script>
+        // Question no 1 
+        // declare and initialize an empty multidimensional array 
+        let emptyArray = [[], [], []];
+        console.log("Empty Multidimensional Array:");
+        console.log(emptyArray);
+    </script>
+    <script>
+        // Question no 2
+        // declare and initialize the given matrix.
+        let matrix = [
+            [0, 1, 2, 3],
+            [1, 0, 1, 2],
+            [2, 1, 0, 1]
+        ];
+
+        console.log("Initialized Matrix:");
+        console.log(matrix);
+    </script>
+
+      
+    <script>
+        // Question no 3 
+        document.write("Numeric counting")
+        for(let i=1; i<=10; i++){
+            console.log(i);
+        }
+            </script>
+ <script>
+        // Question no 4 
+        let numbe =prompt("Enter a number to show its multipliction tabel");
+        for(let i=1; i<=10; i++){
+            console.log(`${number} * ${i} = ${number * i}`);
+        }
+
+         let number1 =prompt("Enter length multipliction tabel");
+         let num="";
+        for(let i=1; i<=2;i++){
+            num+=number[i]+"<br>";
+            console.log(`${number} *${i} = ${number * i}`);
+        }
+//             </script>
+//  <script>
+//         // Question no 5
+var fruits = ["apple", "banana", "mango", "orange", "strawberry"];
+
+for (var i = 0; i < fruits.length; i++) {
+  console.log("Element at index" + i +
+  fruits[i]);
+}
+
+
+        </script>
+ <script>
+ // Question no 6
+//  counting 
+      let series = "";
+    for (let i = 1; i <= 15; i++) {
+      series += i;
+      if (i < 15) {
+        series += ", ";
+      }
+    }
+    document.getElementById("counting").innerText = series; 
+    //   reverse counting 
+    let result = "Reverse counting: ";
+    for (let i = 10; i >= 1; i--) {
+      result += i;
+      if (i > 1) {
+        result += ", ";
+      }
+    }
+document.getElementById("output").innerText = result;
+
+
+
+// print reverse counting sequence 
+for(let i=20;i>=1;i--){
+    console.log(i);
+}
+
+
+// print even number through for loop 
+document.write("even")
+for(let i=1;i<=20;i++){
+    if(i%2==0){
+        console.log(i+"");
+    }
+}
+    </script>
+    <script>
+    //   odd number 
+      let oddNumbers = "";
+    for (let i = 1; i <= 15; i += 2) {
+      oddNumbers += i;
+      if (i < 15) {
+        oddNumbers += ", ";
+      }
+    }
+    document.getElementById("oddSeries").innerText = oddNumbers;
+
+    </script>
+    <script>
+      // series 
+          let serie = "";
+    for (let i = 2; i <= 20; i += 2) {
+      series += i + "k";
+      if (i < 20) {
+        series += ", ";
+      }
+    }
+    document.getElementById("seriesK").innerText = series;
+
+    </script>
+    <script>
+        // Question no 7 
+        let B = ["cake", "apple", "pie", "cookie", "chips", "patties"];
+
+let userInput = prompt("Welcome to the bakery! What do you want to order?").tolowerCase();
+
+let found = false;
+
+for (let i = 0; i < a.length; i++) {
+  if (a[i].toLowerCase() === userInput) {
+    found = true;
+    alert(userInput + " is available at index " + i + " in our bakery.");
+    break;
+  }
+}
+
+if (!found) {
+  alert("We are sorry. " + userInput + " is not available in our bakery.");
+}
+
+
+    </script>
+    <script>
+      // Question no 8 
+      // largest numb er given array 
+const number=[24, 53, 78, 91, 12];
+let largest=[0];
+for(let i=0; i<number.length;i++){
+  if(number[i]>largest){
+    largest= number[i];
+  }
+
+}
+console.log("the largest number is:" +largest)
+    </script>
+   
+    <script>
+        // Question no 9
+      // smallest numb er given array 
+      let A = [24, 53, 78, 91, 12];
+    let smallest = A[0];
+
+    for (let i = 1; i < A.length; i++) {
+      if (A[i] < smallest) {
+        smallest = A[i];
+      }
+    }
+
+    document.getElementById("result").innerText = "The smallest number is: " + smallest;
+    // </script>
+    <script>
+        // qustion no 10 
+        for(var i =0; i<=100; i++){
+            console.log(i);
+        }
+    </script>
+</body>
+</html>
